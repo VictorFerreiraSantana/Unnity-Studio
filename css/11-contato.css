@@ -1,0 +1,221 @@
+/* Contato */
+.contato-container {
+    display: flex;
+    gap: 40px;
+}
+
+.contato-info {
+    flex: 1;
+}
+
+.contato-info-item {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.contato-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--dourado);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    color: var(--preto);
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.contato-info-item div h3 {
+    color: var(--cor-texto);
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+.contato-info-item div p {
+    color: var(--cor-texto);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.contato-form {
+    flex: 1;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--cor-borda);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    background: var(--fundo-principal);
+    color: var(--cor-texto);
+    border-radius: 5px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--dourado);
+    box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* RESPONSIVIDADE CONTATO */
+@media (max-width: 992px) {
+    .contato-container {
+        gap: 30px;
+    }
+    
+    .contato-info-item {
+        margin-bottom: 20px;
+    }
+    
+    .contato-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 0.9rem;
+        margin-right: 12px;
+    }
+    
+    .contato-info-item div h3 {
+        font-size: 1rem;
+        margin-bottom: 3px;
+    }
+    
+    .contato-info-item div p {
+        font-size: 0.9rem;
+    }
+    
+    .form-group {
+        margin-bottom: 15px;
+    }
+    
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+    
+    .form-group textarea {
+        height: 100px;
+    }
+}
+
+@media (max-width: 768px) {
+    .contato-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .contato-info, .contato-form {
+        flex: none;
+        width: 100%;
+    }
+    
+    .contato-info-item {
+        margin-bottom: 18px;
+    }
+    
+    .contato-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 0.8rem;
+        margin-right: 10px;
+    }
+    
+    .contato-info-item div h3 {
+        font-size: 0.95rem;
+    }
+    
+    .contato-info-item div p {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .contato-container {
+        gap: 25px;
+    }
+    
+    .contato-info-item {
+        margin-bottom: 15px;
+    }
+    
+    .contato-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 0.75rem;
+    }
+    
+    .contato-info-item div h3 {
+        font-size: 0.9rem;
+        margin-bottom: 2px;
+    }
+    
+    .contato-info-item div p {
+        font-size: 0.8rem;
+    }
+    
+    .form-group {
+        margin-bottom: 12px;
+    }
+    
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        padding: 8px 10px;
+        font-size: 0.85rem;
+    }
+    
+    .form-group textarea {
+        height: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contato-info-item {
+        margin-bottom: 12px;
+    }
+    
+    .contato-icon {
+        width: 25px;
+        height: 25px;
+        font-size: 0.7rem;
+        margin-right: 8px;
+    }
+    
+    .contato-info-item div h3 {
+        font-size: 0.85rem;
+    }
+    
+    .contato-info-item div p {
+        font-size: 0.75rem;
+    }
+    
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        padding: 6px 8px;
+        font-size: 0.8rem;
+    }
+    
+    .form-group textarea {
+        height: 70px;
+    }
+}

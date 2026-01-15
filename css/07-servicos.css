@@ -1,0 +1,172 @@
+/* Serviços com fundo NOBRE */
+.servicos-especiais {
+    position: relative;
+    overflow: hidden;
+    padding: 80px 0;
+}
+
+.servicos-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+}
+
+.servicos .container {
+    position: relative;
+    z-index: 2;
+}
+
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.servico-card {
+    background: rgba(20, 20, 20, 0.7);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    text-align: center;
+    padding: 30px 20px;
+    border: 1px solid rgba(230, 192, 128, 0.15);
+    position: relative;
+}
+
+.servico-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    border-color: rgba(230, 192, 128, 0.3);
+}
+
+.servico-icon {
+    font-size: 2.5rem;
+    color: var(--dourado-claro);
+    margin-bottom: 20px;
+}
+
+.servico-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: var(--dourado-claro);
+}
+
+.preco {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--dourado);
+    margin: 15px 0;
+}
+
+/* Versão branca do efeito para modo claro */
+.light-mode .servicos-background {
+    background-color: #f8f8f8;
+}
+
+.light-mode .servico-card {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.light-mode .servico-card h3 {
+    color: var(--preto);
+}
+
+.light-mode .servico-icon {
+    color: var(--dourado);
+}
+
+/* RESPONSIVIDADE SERVIÇOS */
+@media (max-width: 992px) {
+    .servicos-especiais {
+        padding: 60px 0;
+    }
+    
+    .servicos-grid {
+        gap: 25px;
+        margin-top: 25px;
+    }
+    
+    .servico-card {
+        padding: 25px 15px;
+    }
+    
+    .servico-icon {
+        font-size: 2.2rem;
+        margin-bottom: 15px;
+    }
+    
+    .servico-card h3 {
+        font-size: 1.3rem;
+        margin-bottom: 12px;
+    }
+    
+    .preco {
+        font-size: 1.3rem;
+        margin: 12px 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .servicos-especiais {
+        padding: 50px 0;
+    }
+    
+    .servicos-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 20px;
+    }
+    
+    .servico-card {
+        padding: 20px 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .servicos-especiais {
+        padding: 40px 0;
+    }
+    
+    .servico-card {
+        padding: 20px 10px;
+    }
+    
+    .servico-icon {
+        font-size: 2rem;
+        margin-bottom: 12px;
+    }
+    
+    .servico-card h3 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+    }
+    
+    .preco {
+        font-size: 1.2rem;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .servico-card {
+        padding: 15px 10px;
+    }
+    
+    .servico-icon {
+        font-size: 1.8rem;
+    }
+    
+    .servico-card h3 {
+        font-size: 1.1rem;
+    }
+    
+    .preco {
+        font-size: 1.1rem;
+    }
+}

@@ -1,0 +1,327 @@
+/* Localização */
+.localizacao-container {
+    display: flex;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.mapa-container {
+    flex: 2;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 2px solid var(--dourado);
+    height: 500px;
+}
+
+.mapa-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #2c2c54;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    font-size: 1.2rem;
+    text-align: center;
+    padding: 20px;
+}
+
+.mapa-placeholder i {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: var(--dourado-claro);
+}
+
+.mapa-placeholder p {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.mapa-placeholder small {
+    font-size: 0.9rem;
+    margin-top: 10px;
+    opacity: 0.7;
+}
+
+.info-localizacao {
+    flex: 1;
+    background: var(--fundo-principal);
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--cor-borda);
+}
+
+.info-localizacao h3 {
+    color: var(--dourado);
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.endereco-item {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.endereco-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--dourado);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    color: var(--preto);
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.endereco-texto h4 {
+    color: var(--cor-texto);
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+.endereco-texto p {
+    color: var(--cor-texto);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.horario-lista {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.horario-lista li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.horario-lista li:last-child {
+    border-bottom: none;
+}
+
+.dia {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.hora {
+    color: var(--dourado);
+    font-size: 0.95rem;
+}
+
+/* RESPONSIVIDADE LOCALIZAÇÃO */
+@media (max-width: 992px) {
+    .localizacao-container {
+        gap: 30px;
+        margin-top: 40px;
+    }
+    
+    .mapa-container {
+        height: 450px;
+    }
+    
+    .info-localizacao {
+        padding: 25px;
+    }
+    
+    .info-localizacao h3 {
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+    }
+    
+    .endereco-item {
+        margin-bottom: 20px;
+    }
+    
+    .endereco-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+        margin-right: 15px;
+    }
+    
+    .endereco-texto h4 {
+        font-size: 1rem;
+    }
+    
+    .endereco-texto p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .localizacao-container {
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 30px;
+    }
+    
+    .mapa-container, .info-localizacao {
+        flex: none;
+        width: 100%;
+    }
+    
+    .mapa-container {
+        height: 400px;
+    }
+    
+    .info-localizacao {
+        padding: 20px;
+    }
+    
+    .info-localizacao h3 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+    
+    .endereco-item {
+        margin-bottom: 18px;
+    }
+    
+    .endereco-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+        margin-right: 12px;
+    }
+    
+    .endereco-texto h4 {
+        font-size: 0.95rem;
+        margin-bottom: 3px;
+    }
+    
+    .endereco-texto p {
+        font-size: 0.85rem;
+    }
+    
+    .dia, .hora {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .localizacao-container {
+        gap: 25px;
+        margin-top: 25px;
+    }
+    
+    .mapa-container {
+        height: 350px;
+        border-width: 1px;
+    }
+    
+    .mapa-placeholder {
+        font-size: 1rem;
+        padding: 15px;
+    }
+    
+    .mapa-placeholder i {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+    
+    .mapa-placeholder p {
+        font-size: 1rem;
+        margin-bottom: 8px;
+    }
+    
+    .mapa-placeholder small {
+        font-size: 0.8rem;
+    }
+    
+    .info-localizacao {
+        padding: 15px;
+    }
+    
+    .info-localizacao h3 {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+    }
+    
+    .endereco-item {
+        margin-bottom: 15px;
+    }
+    
+    .endereco-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 0.9rem;
+        margin-right: 10px;
+    }
+    
+    .endereco-texto h4 {
+        font-size: 0.9rem;
+    }
+    
+    .endereco-texto p {
+        font-size: 0.8rem;
+    }
+    
+    .horario-lista {
+        margin-top: 15px;
+    }
+    
+    .horario-lista li {
+        padding: 8px 0;
+    }
+    
+    .dia, .hora {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .mapa-container {
+        height: 300px;
+    }
+    
+    .mapa-placeholder {
+        font-size: 0.9rem;
+    }
+    
+    .mapa-placeholder i {
+        font-size: 2rem;
+        margin-bottom: 12px;
+    }
+    
+    .mapa-placeholder p {
+        font-size: 0.9rem;
+    }
+    
+    .info-localizacao {
+        padding: 12px;
+    }
+    
+    .info-localizacao h3 {
+        font-size: 1.2rem;
+        margin-bottom: 12px;
+    }
+    
+    .endereco-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 0.8rem;
+    }
+    
+    .endereco-texto h4 {
+        font-size: 0.85rem;
+    }
+    
+    .endereco-texto p {
+        font-size: 0.75rem;
+    }
+    
+    .dia, .hora {
+        font-size: 0.8rem;
+    }
+}

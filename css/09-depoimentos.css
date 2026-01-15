@@ -1,0 +1,194 @@
+/* Depoimentos */
+.depoimentos-container {
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.depoimento {
+    background: var(--fundo-principal);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    margin: 20px;
+    border-left: 3px solid var(--dourado);
+    border: 1px solid var(--cor-borda);
+}
+
+.depoimento-texto {
+    font-style: italic;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    position: relative;
+    line-height: 1.6;
+}
+
+.depoimento-texto:before,
+.depoimento-texto:after {
+    content: '"';
+    font-size: 2.5rem;
+    color: var(--dourado);
+    opacity: 0.2;
+    position: absolute;
+}
+
+.depoimento-texto:before {
+    top: -15px;
+    left: -10px;
+}
+
+.depoimento-texto:after {
+    bottom: -30px;
+    right: -10px;
+}
+
+.cliente {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.cliente-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 15px;
+    border: 2px solid var(--dourado);
+}
+
+.cliente-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cliente-info h4 {
+    margin-bottom: 3px;
+    color: var(--cor-texto);
+    font-size: 1rem;
+}
+
+.cliente-info p {
+    color: var(--dourado);
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+/* RESPONSIVIDADE DEPOIMENTOS */
+@media (max-width: 992px) {
+    .depoimento {
+        padding: 25px;
+        margin: 15px;
+    }
+    
+    .depoimento-texto {
+        font-size: 0.95rem;
+    }
+    
+    .depoimento-texto:before {
+        font-size: 2.2rem;
+        top: -12px;
+        left: -8px;
+    }
+    
+    .depoimento-texto:after {
+        font-size: 2.2rem;
+        bottom: -25px;
+        right: -8px;
+    }
+}
+
+@media (max-width: 768px) {
+    .depoimento {
+        padding: 20px 15px;
+        margin: 15px 10px;
+    }
+    
+    .depoimento-texto {
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+    }
+    
+    .cliente {
+        margin-top: 15px;
+    }
+    
+    .cliente-img {
+        width: 45px;
+        height: 45px;
+        margin-right: 12px;
+    }
+    
+    .cliente-info h4 {
+        font-size: 0.95rem;
+        margin-bottom: 2px;
+    }
+    
+    .cliente-info p {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .depoimento {
+        padding: 15px 12px;
+        margin: 10px 5px;
+        border-left-width: 2px;
+    }
+    
+    .depoimento-texto {
+        font-size: 0.85rem;
+    }
+    
+    .depoimento-texto:before {
+        font-size: 2rem;
+        top: -10px;
+        left: -6px;
+    }
+    
+    .depoimento-texto:after {
+        font-size: 2rem;
+        bottom: -20px;
+        right: -6px;
+    }
+    
+    .cliente-img {
+        width: 40px;
+        height: 40px;
+        margin-right: 10px;
+        border-width: 1px;
+    }
+    
+    .cliente-info h4 {
+        font-size: 0.9rem;
+    }
+    
+    .cliente-info p {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .depoimento {
+        padding: 12px 10px;
+        margin: 8px 3px;
+    }
+    
+    .depoimento-texto {
+        font-size: 0.8rem;
+        line-height: 1.5;
+    }
+    
+    .cliente {
+        flex-direction: column;
+        margin-top: 12px;
+        gap: 8px;
+    }
+    
+    .cliente-img {
+        margin-right: 0;
+    }
+}

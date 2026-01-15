@@ -1,0 +1,251 @@
+:root {
+    --branco: #ffffff;
+    --preto: #121212;
+    --cinza-escuro: #1e1e1e;
+    --cinza-medio: #2d2d2d;
+    --cinza-claro: #f0f0f0;
+    --dourado: #d4af37;
+    --dourado-claro: #e6c977;
+    --texto-claro: #333333;
+    --texto-escuro: #dddddd;
+    --gold-light: rgba(230, 192, 128, 0.08);
+    --gold-mid: rgba(230, 192, 128, 0.12);
+    --gold-strong: rgba(230, 192, 128, 0.25);
+    --white-subtle: rgba(255, 255, 255, 0.05);
+    --white-mid: rgba(255, 255, 255, 0.08);
+}
+
+.light-mode {
+    --fundo-principal: var(--branco);
+    --fundo-secundario: var(--cinza-claro);
+    --cor-texto: var(--texto-claro);
+    --cor-borda: rgba(0, 0, 0, 0.1);
+}
+
+.dark-mode {
+    --fundo-principal: var(--preto);
+    --fundo-secundario: var(--cinza-escuro);
+    --cor-texto: var(--texto-escuro);
+    --cor-borda: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--cor-texto);
+    background-color: var(--fundo-principal);
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--cor-texto);
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2.2rem;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+h2:after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--dourado);
+}
+
+.btn {
+    display: inline-block;
+    background: var(--dourado);
+    color: var(--preto);
+    padding: 12px 25px;
+    border: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);
+}
+
+.btn:hover {
+    background: var(--dourado-claro);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(212, 175, 55, 0.4);
+}
+
+.servico-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 0.85rem;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-center h2:after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Linhas divisórias sutis */
+.divider-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+    margin: 0 auto;
+    max-width: 60%;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.appear {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile Overlay */
+.mobile-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.mobile-overlay.active {
+    display: block;
+}
+
+/* RESPONSIVIDADE COMPLETA */
+@media (max-width: 1200px) {
+    .container {
+        width: 95%;
+    }
+    
+    h1 {
+        font-size: 2.5rem;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 992px) {
+    section {
+        padding: 60px 0;
+    }
+    
+    h1 {
+        font-size: 2.2rem;
+    }
+    
+    h2 {
+        font-size: 1.8rem;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 50px 0;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.6rem;
+    }
+    
+    .container {
+        width: 95%;
+        padding: 0 10px;
+    }
+    
+    .divider-line {
+        max-width: 80%;
+    }
+}
+
+@media (max-width: 576px) {
+    section {
+        padding: 40px 0;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    h2 {
+        font-size: 1.4rem;
+        margin-bottom: 30px;
+    }
+    
+    h2:after {
+        bottom: -8px;
+        height: 2px;
+    }
+    
+    .btn {
+        padding: 8px 16px;
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+    
+    h2 {
+        font-size: 1.3rem;
+    }
+    
+    .text-center h2:after {
+        width: 40px;
+    }
+}

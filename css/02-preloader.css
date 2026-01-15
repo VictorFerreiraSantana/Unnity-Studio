@@ -1,0 +1,178 @@
+/* Preloader e Efeitos de Partículas - TEMPO MAIS LENTO */
+
+/* Preloader Styles */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--preto, #121212) 0%, var(--cinza-escuro, #1e1e1e) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    transition: all 2s ease-out;
+}
+
+#preloader.preloader-hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.preloader-content {
+    text-align: center;
+    max-width: 400px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Logo animada */
+.logo-animated {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--branco, #ffffff);
+    margin-bottom: 40px;
+    position: relative;
+    animation: logoPulse 4s infinite ease-in-out;
+}
+
+.logo-animated span {
+    color: var(--dourado, #d4af37);
+}
+
+@keyframes logoPulse {
+    0%, 100% {
+        transform: scale(1);
+        text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+    }
+    50% {
+        transform: scale(1.05);
+        text-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+    }
+}
+
+.loading-text {
+    color: var(--branco, #ffffff);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    margin: 30px 0 20px;
+    opacity: 0.8;
+    animation: textoFade 4s ease-in-out infinite;
+}
+
+@keyframes textoFade {
+    0%, 100% {
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+.loading-bar {
+    width: 200px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.loading-progress {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--dourado, #d4af37) 0%, var(--dourado-claro, #e6c977) 100%);
+    border-radius: 2px;
+    animation: loadingProgress 6s ease-in-out;
+    animation-fill-mode: forwards;
+}
+
+@keyframes loadingProgress {
+    0% {
+        width: 0%;
+    }
+    100% {
+        width: 100%;
+    }
+}
+
+/* Partículas Douradas na Hero Section */
+.particle-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.gold-particle {
+    position: absolute;
+    background: var(--dourado, #d4af37);
+    border-radius: 50%;
+    opacity: 0;
+    animation: floatParticle linear infinite;
+}
+
+@keyframes floatParticle {
+    0% {
+        transform: translateY(100vh) translateX(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.8;
+    }
+    90% {
+        opacity: 0.6;
+    }
+    100% {
+        transform: translateY(-100px) translateX(100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* RESPONSIVIDADE PRELOADER */
+@media (max-width: 768px) {
+    .logo-animated {
+        font-size: 2.5rem;
+    }
+    
+    .preloader-content {
+        padding: 20px;
+        margin: 0 15px;
+    }
+    
+    .loading-text {
+        font-size: 0.8rem;
+    }
+    
+    .loading-bar {
+        width: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-animated {
+        font-size: 2rem;
+    }
+    
+    .preloader-content {
+        padding: 15px;
+        margin: 0 10px;
+    }
+    
+    .loading-text {
+        font-size: 0.75rem;
+        margin: 20px 0 15px;
+    }
+    
+    .loading-bar {
+        width: 120px;
+        height: 3px;
+    }
+}

@@ -1,0 +1,67 @@
+/* Sobre */
+.sobre {
+    background-color: var(--fundo-secundario);
+}
+
+.sobre-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.sobre-texto {
+    flex: 1;
+}
+
+.sobre-imagem {
+    flex: 1;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border: 2px solid var(--dourado);
+}
+
+.sobre-imagem img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.sobre-imagem:hover img {
+    transform: scale(1.03);
+}
+
+/* RESPONSIVIDADE SOBRE */
+@media (max-width: 992px) {
+    .sobre-content {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .sobre-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .sobre-texto, .sobre-imagem {
+        flex: none;
+        width: 100%;
+    }
+    
+    .sobre-imagem {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .sobre-content {
+        gap: 25px;
+    }
+    
+    .sobre-imagem {
+        border-width: 1px;
+    }
+}
